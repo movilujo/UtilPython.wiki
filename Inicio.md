@@ -1,2 +1,0 @@
-misUtilidades.py
-Class Articulacion
