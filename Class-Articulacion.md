@@ -19,4 +19,10 @@ Atributo | Descripción
 
 Método | Descripción
 -------- | --------
-**Constructor** | Crea un nuevo objeto tipo Articulación para ello le pasaremos el objeto `Puerto Serie` y la identificación de la articulación. Ejemplo ```python Brazo = Articulacion(sp, 'a')```
+**Constructor** | Crea un nuevo objeto tipo Articulación para ello le pasaremos el objeto `Puerto Serie` y la identificación de la articulación. Ejemplo ```Brazo = Articulacion(sp, 'a')```
+**defArticulacion(vAbertura, vEje, vLong)** | Una vez creado el objeto `Articulacion`con este método completamos su descripción definiendo su **abertura**, el **eje de rotación** y su **longitud**.
+**setAng(pAng)** | Mediante este método, asignamos el nuevo valor del ángulo a esta articulación. Es en este método donde se envía al puerto serie el comando correspondiente para actuar en ese servo.
+**minAng()** | Devuelve el ángulo menor de la abertura de la articulación.
+**maxAng()** | Devuelve el ángulo mayor de la abertura de la articulación.
+
+
