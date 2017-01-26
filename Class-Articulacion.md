@@ -25,4 +25,4 @@ Método | Descripción
 **minAng()** | Devuelve el ángulo menor de la abertura de la articulación.
 **maxAng()** | Devuelve el ángulo mayor de la abertura de la articulación.
 
-
+El resto de métodos definidos en la clase son los correspondientes setter y getter de los atributos de la misma.
