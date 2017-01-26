@@ -19,10 +19,13 @@ Atributo | Descripción
 
 Método | Descripción
 -------- | --------
-**Constructor** | Crea un nuevo objeto tipo Articulación para ello le pasaremos el objeto `Puerto Serie` y la identificación de la articulación. Ejemplo ```Brazo = Articulacion(sp, 'a')```
-**defArticulacion(vAbertura, vEje, vLong)** | Una vez creado el objeto `Articulacion`con este método completamos su descripción definiendo su **abertura**, el **eje de rotación** y su **longitud**.
-**setAng(pAng)** | Mediante este método, asignamos el nuevo valor del ángulo a esta articulación. Es en este método donde se envía al puerto serie el comando correspondiente para actuar en ese servo.
-**minAng()** | Devuelve el ángulo menor de la abertura de la articulación.
-**maxAng()** | Devuelve el ángulo mayor de la abertura de la articulación.
+**setBrazo(pAbertura, pLong)** | pendiente
+**setAnteBrazo(pAbertura, pLong)** | pendiente
+**setMuneca(pAbertura, pLong)** | pendiente
+**posDK(ang1, ang2, ang3)** | pendiente
+**posIK(vX, vY)** | pendiente
+**posXYTray(vX, vY)** | pendiente
+**getIK()** | pendiente
+
 
 El resto de métodos definidos en la clase son los correspondientes setter y getter de los atributos de la misma.
