@@ -1,4 +1,4 @@
-Fichero Python que ontiene las siguientes funciones:
+Fichero Python que contiene las siguientes funciones:
 
 Función | Descripcion
 --- | --- 
