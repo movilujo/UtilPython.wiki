@@ -17,4 +17,8 @@ Atributo | Descripción
 
 ## Métodos
 
-
+Método | Descripción
+-------- | --------
+**Constructor** | Crea un nuevo objeto tipo Articulación para ello le pasaremos el objeto `Puerto Serie` y la identificación de la articulación. Ejemplo ```python
+Brazo = Articulacion(sp, 'a')
+'''
