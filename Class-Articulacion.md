@@ -8,4 +8,13 @@ Con esta clase se describe y controla las articulaciones de un brazo robótico, 
 
 Atributo | Descripción
 -------- | --------
-**sp** | Objeto Serial Port
+** sp ** | Objeto Serial Port
+** Dir ** | Identifica la articulación y se envía como parte del comando, para identificar el servo que hay que mover. Se utilizan las letras minúsculas empezando por la 'a' (a, b, c...).
+** abertura ** | Objeto tipo lista con los valores del menor y mayor ángulo que puede tomar el servor.
+** eje ** | Identifica el eje de un sistema de 3D alrededor del cual se produce el giro de esa articulación.
+** ang ** | Almacena el ángulo en el que se encuentra la articulación
+** lng ** | Longitud de la articulación
+
+## Métodos
+
+
