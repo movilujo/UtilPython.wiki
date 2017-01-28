@@ -12,7 +12,7 @@ Atributo | Descripción
 **X** | Posición actual en el eje X
 **Y** | Posición actual en el eje Y
 **H** | Altura en Z en la que se encuentra la primera articulación
-**esCabeceo** | Indica si tiene cabeceo o no (Boolean). ¿Qué es el cabeceo? Si queremos que una extremidad,por ejemplo, la muñeca o última extremidad, su posición permanezca constante desde el punto de vista del observador, por ejemplo, que permanezca siempre paralela a la base.
+**esCabeceo** | Indica si tiene cabeceo o no (Boolean). ¿Qué es el cabeceo? Cabeceo es cuando queremos que la posición de una extremidad,por ejemplo, la muñeca, permanezca constante desde el punto de vista del observador, por ejemplo, que permanezca siempre paralela a la base.
 **cabeceo** | En este atributo asignamos el angulo que queremos asignar al cabeceo de la muñeca.
 
 ## Métodos
